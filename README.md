@@ -1,3 +1,5 @@
-I made this text editor with java
+# Text Editor
 
-you must have java installed to run this
+I made this text editor with Java.
+
+You must have Java installed to run this.
